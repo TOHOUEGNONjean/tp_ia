@@ -1,0 +1,241 @@
+fichier;dossier;classe;type_fraude;champ;detail;zone_x;zone_y;zone_l;zone_h;modele;type_doc;num;paire;split;angle_niveau;pitch;yaw;roll;flou;bruit;qualite_jpeg;fond
+m01_attestation_001_orig.jpg;authentiques;0;aucune;;;;;;;m01;attestation;1;m01_attestation_001;train;face;-2.73;-2.1;-0.54;0.31;2.01;76;bureau_gris
+m01_attestation_001_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;matricule;angle=-3.0 dx=8 dy=8;715;610;84;37;m01;attestation;1;m01_attestation_001;train;face;-2.73;-2.1;-0.54;0.31;2.01;76;bureau_gris
+m01_attestation_002_orig.jpg;authentiques;0;aucune;;;;;;;m01;attestation;2;m01_attestation_002;train;leger;3.74;8.44;4.65;0.27;3.77;87;table_sombre
+m01_attestation_002_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;nom;angle=2.0 dx=16 dy=4;364;472;257;55;m01;attestation;2;m01_attestation_002;train;leger;3.74;8.44;4.65;0.27;3.77;87;table_sombre
+m01_attestation_003_orig.jpg;authentiques;0;aucune;;;;;;;m01;attestation;3;m01_attestation_003;val;fort;24.3;12.17;6.36;0.86;2.15;88;tissu
+m01_attestation_003_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;311;182;141;148;m01;attestation;3;m01_attestation_003;val;fort;24.3;12.17;6.36;0.86;2.15;88;tissu
+m01_attestation_004_orig.jpg;authentiques;0;aucune;;;;;;;m01;attestation;4;m01_attestation_004;test;face;-2.04;-1.08;0.85;1.0;2.35;91;tissu
+m01_attestation_004_faux_zone_masquee.jpg;falsifies;1;zone_masquee;mention;Sans;1077;669;180;37;m01;attestation;4;m01_attestation_004;test;face;-2.04;-1.08;0.85;1.0;2.35;91;tissu
+m01_attestation_005_orig.jpg;authentiques;0;aucune;;;;;;;m01;attestation;5;m01_attestation_005;val;leger;3.8;13.26;0.92;0.69;2.74;78;bois
+m01_attestation_005_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=43 echelle=1.00;351;768;99;106;m01;attestation;5;m01_attestation_005;val;leger;3.8;13.26;0.92;0.69;2.74;78;bois
+m01_attestation_006_orig.jpg;authentiques;0;aucune;;;;;;;m01;attestation;6;m01_attestation_006;train;fort;-26.17;-9.05;6.97;1.01;5.47;78;tissu
+m01_attestation_006_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;encre;1003;871;115;123;m01;attestation;6;m01_attestation_006;train;fort;-26.17;-9.05;6.97;1.01;5.47;78;tissu
+m01_attestation_007_orig.jpg;authentiques;0;aucune;;;;;;;m01;attestation;7;m01_attestation_007;train;face;0.68;0.11;-0.03;1.27;5.45;94;tissu
+m01_attestation_007_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;encre;290;797;107;107;m01;attestation;7;m01_attestation_007;train;face;0.68;0.11;-0.03;1.27;5.45;94;tissu
+m01_attestation_008_orig.jpg;authentiques;0;aucune;;;;;;;m01;attestation;8;m01_attestation_008;train;leger;2.07;-9.17;2.6;0.77;1.93;93;tissu
+m01_attestation_008_faux_texte_modifie.jpg;falsifies;1;texte_modifie;matricule;SerifB;744;516;78;31;m01;attestation;8;m01_attestation_008;train;leger;2.07;-9.17;2.6;0.77;1.93;93;tissu
+m01_attestation_009_orig.jpg;authentiques;0;aucune;;;;;;;m01;attestation;9;m01_attestation_009;train;fort;0.76;-20.33;-5.93;0.56;3.49;92;nappe_claire
+m01_attestation_009_faux_texte_modifie.jpg;falsifies;1;texte_modifie;specialite;Serif;413;746;298;58;m01;attestation;9;m01_attestation_009;train;fort;0.76;-20.33;-5.93;0.56;3.49;92;nappe_claire
+m01_attestation_010_orig.jpg;authentiques;0;aucune;;;;;;;m01;attestation;10;m01_attestation_010;test;face;-0.63;-0.04;1.25;0.24;3.55;83;bois
+m01_attestation_010_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;lieu;angle=1.2 dx=-13 dy=-6;1085;482;107;29;m01;attestation;10;m01_attestation_010;test;face;-0.63;-0.04;1.25;0.24;3.55;83;bois
+m01_attestation_011_orig.jpg;authentiques;0;aucune;;;;;;;m01;attestation;11;m01_attestation_011;train;leger;4.74;12.72;-1.81;1.16;2.74;91;bureau_gris
+m01_attestation_011_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;naiss;angle=0.9 dx=14 dy=8;801;481;101;40;m01;attestation;11;m01_attestation_011;train;leger;4.74;12.72;-1.81;1.16;2.74;91;bureau_gris
+m01_attestation_012_orig.jpg;authentiques;0;aucune;;;;;;;m01;attestation;12;m01_attestation_012;train;fort;-8.32;-18.39;3.81;0.69;2.31;85;nappe_claire
+m01_attestation_012_faux_signature_collee.jpg;falsifies;1;signature_collee;signature;encre;1137;862;140;81;m01;attestation;12;m01_attestation_012;train;fort;-8.32;-18.39;3.81;0.69;2.31;85;nappe_claire
+m02_diplome_001_orig.jpg;authentiques;0;aucune;;;;;;;m02;diplome;1;m02_diplome_001;train;face;2.31;3.16;1.37;1.02;3.02;87;bureau_gris
+m02_diplome_001_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=42 echelle=1.07;331;752;111;111;m02;diplome;1;m02_diplome_001;train;face;2.31;3.16;1.37;1.02;3.02;87;bureau_gris
+m02_diplome_002_orig.jpg;authentiques;0;aucune;;;;;;;m02;diplome;2;m02_diplome_002;train;leger;5.93;-0.23;-5.18;0.04;3.39;74;nappe_claire
+m02_diplome_002_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;Fait à Sakaro, le 14 août 2018;660;773;206;43;m02;diplome;2;m02_diplome_002;train;leger;5.93;-0.23;-5.18;0.04;3.39;74;nappe_claire
+m02_diplome_003_orig.jpg;authentiques;0;aucune;;;;;;;m02;diplome;3;m02_diplome_003;train;fort;-6.98;19.43;-4.52;0.8;2.37;89;tissu
+m02_diplome_003_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=42 echelle=0.97;1088;780;135;134;m02;diplome;3;m02_diplome_003;train;fort;-6.98;19.43;-4.52;0.8;2.37;89;tissu
+m02_diplome_004_orig.jpg;authentiques;0;aucune;;;;;;;m02;diplome;4;m02_diplome_004;train;face;1.93;0.42;-2.67;0.03;3.75;94;bureau_gris
+m02_diplome_004_faux_texte_modifie.jpg;falsifies;1;texte_modifie;nom;SerifB;515;497;513;70;m02;diplome;4;m02_diplome_004;train;face;1.93;0.42;-2.67;0.03;3.75;94;bureau_gris
+m02_diplome_005_orig.jpg;authentiques;0;aucune;;;;;;;m02;diplome;5;m02_diplome_005;val;leger;10.7;0.41;-0.88;1.21;2.08;77;nappe_claire
+m02_diplome_005_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;Fait à Sakaro, le 12 juillet 2021;724;734;233;29;m02;diplome;5;m02_diplome_005;val;leger;10.7;0.41;-0.88;1.21;2.08;77;nappe_claire
+m02_diplome_006_orig.jpg;authentiques;0;aucune;;;;;;;m02;diplome;6;m02_diplome_006;train;fort;-16.07;9.98;-1.62;1.25;2.33;79;table_sombre
+m02_diplome_006_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=-33 echelle=0.93;1101;885;132;136;m02;diplome;6;m02_diplome_006;train;fort;-16.07;9.98;-1.62;1.25;2.33;79;table_sombre
+m02_diplome_007_orig.jpg;authentiques;0;aucune;;;;;;;m02;diplome;7;m02_diplome_007;test;face;1.14;1.2;2.37;0.01;3.12;91;table_sombre
+m02_diplome_007_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;naiss;angle=-2.3 dx=8 dy=5;591;493;357;62;m02;diplome;7;m02_diplome_007;test;face;1.14;1.2;2.37;0.01;3.12;91;table_sombre
+m02_diplome_008_orig.jpg;authentiques;0;aucune;;;;;;;m02;diplome;8;m02_diplome_008;val;leger;4.95;-4.88;-3.15;1.24;3.49;86;table_sombre
+m02_diplome_008_faux_texte_modifie.jpg;falsifies;1;texte_modifie;nom;DejaSans;599;510;470;72;m02;diplome;8;m02_diplome_008;val;leger;4.95;-4.88;-3.15;1.24;3.49;86;table_sombre
+m02_diplome_009_orig.jpg;authentiques;0;aucune;;;;;;;m02;diplome;9;m02_diplome_009;test;fort;-13.71;-9.58;0.56;0.4;2.66;90;bois
+m02_diplome_009_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=-38 echelle=0.88;275;886;139;135;m02;diplome;9;m02_diplome_009;test;fort;-13.71;-9.58;0.56;0.4;2.66;90;bois
+m02_diplome_010_orig.jpg;authentiques;0;aucune;;;;;;;m02;diplome;10;m02_diplome_010;train;face;-0.47;0.22;1.79;0.93;5.21;73;bureau_gris
+m02_diplome_010_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;Fait à Sakaro, le 23 mai 2022;679;799;229;33;m02;diplome;10;m02_diplome_010;train;face;-0.47;0.22;1.79;0.93;5.21;73;bureau_gris
+m02_diplome_011_orig.jpg;authentiques;0;aucune;;;;;;;m02;diplome;11;m02_diplome_011;train;leger;-3.85;-7.61;8.0;0.94;3.81;88;bois
+m02_diplome_011_faux_zone_masquee.jpg;falsifies;1;zone_masquee;naiss;Sans;583;556;382;90;m02;diplome;11;m02_diplome_011;train;leger;-3.85;-7.61;8.0;0.94;3.81;88;bois
+m02_diplome_012_orig.jpg;authentiques;0;aucune;;;;;;;m02;diplome;12;m02_diplome_012;train;fort;20.97;13.63;4.72;1.11;2.39;92;nappe_claire
+m02_diplome_012_faux_zone_masquee.jpg;falsifies;1;zone_masquee;mention;Sans;914;673;97;34;m02;diplome;12;m02_diplome_012;train;fort;20.97;13.63;4.72;1.11;2.39;92;nappe_claire
+m03_attestation_001_orig.jpg;authentiques;0;aucune;;;;;;;m03;attestation;1;m03_attestation_001;train;face;2.03;-1.59;-0.87;0.76;2.42;83;table_sombre
+m03_attestation_001_faux_signature_collee.jpg;falsifies;1;signature_collee;signature;encre;826;1056;162;88;m03;attestation;1;m03_attestation_001;train;face;2.03;-1.59;-0.87;0.76;2.42;83;table_sombre
+m03_attestation_002_orig.jpg;authentiques;0;aucune;;;;;;;m03;attestation;2;m03_attestation_002;val;leger;2.75;4.87;3.75;0.58;5.42;74;tissu
+m03_attestation_002_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;note;angle=-2.7 dx=-9 dy=-6;383;798;70;32;m03;attestation;2;m03_attestation_002;val;leger;2.75;4.87;3.75;0.58;5.42;74;tissu
+m03_attestation_003_orig.jpg;authentiques;0;aucune;;;;;;;m03;attestation;3;m03_attestation_003;train;fort;10.46;13.54;4.95;0.78;5.13;84;table_sombre
+m03_attestation_003_faux_signature_collee.jpg;falsifies;1;signature_collee;signature;encre;826;1048;166;96;m03;attestation;3;m03_attestation_003;train;fort;10.46;13.54;4.95;0.78;5.13;84;table_sombre
+m03_attestation_004_orig.jpg;authentiques;0;aucune;;;;;;;m03;attestation;4;m03_attestation_004;train;face;-1.63;-3.68;2.16;0.93;4.56;73;bois
+m03_attestation_004_faux_signature_collee.jpg;falsifies;1;signature_collee;signature;encre;800;1142;165;94;m03;attestation;4;m03_attestation_004;train;face;-1.63;-3.68;2.16;0.93;4.56;73;bois
+m03_attestation_005_orig.jpg;authentiques;0;aucune;;;;;;;m03;attestation;5;m03_attestation_005;train;leger;-1.25;8.43;1.51;0.08;3.81;93;tissu
+m03_attestation_005_faux_texte_modifie.jpg;falsifies;1;texte_modifie;nom;Serif;467;604;124;18;m03;attestation;5;m03_attestation_005;train;leger;-1.25;8.43;1.51;0.08;3.81;93;tissu
+m03_attestation_006_orig.jpg;authentiques;0;aucune;;;;;;;m03;attestation;6;m03_attestation_006;train;fort;4.94;-19.47;-6.68;0.68;3.63;73;nappe_claire
+m03_attestation_006_faux_signature_collee.jpg;falsifies;1;signature_collee;signature;encre;859;1061;139;84;m03;attestation;6;m03_attestation_006;train;fort;4.94;-19.47;-6.68;0.68;3.63;73;nappe_claire
+m03_attestation_007_orig.jpg;authentiques;0;aucune;;;;;;;m03;attestation;7;m03_attestation_007;train;face;4.89;0.77;-1.49;0.11;2.55;94;nappe_claire
+m03_attestation_007_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;encre;808;1057;130;125;m03;attestation;7;m03_attestation_007;train;face;4.89;0.77;-1.49;0.11;2.55;94;nappe_claire
+m03_attestation_008_orig.jpg;authentiques;0;aucune;;;;;;;m03;attestation;8;m03_attestation_008;val;leger;-10.81;-6.75;0.74;1.09;3.65;93;tissu
+m03_attestation_008_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=-25 echelle=1.09;799;1097;135;140;m03;attestation;8;m03_attestation_008;val;leger;-10.81;-6.75;0.74;1.09;3.65;93;tissu
+m03_attestation_009_orig.jpg;authentiques;0;aucune;;;;;;;m03;attestation;9;m03_attestation_009;train;fort;-18.0;16.2;-8.62;1.2;3.52;77;bois
+m03_attestation_009_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=-43 echelle=0.85;776;1032;105;108;m03;attestation;9;m03_attestation_009;train;fort;-18.0;16.2;-8.62;1.2;3.52;77;bois
+m03_attestation_010_orig.jpg;authentiques;0;aucune;;;;;;;m03;attestation;10;m03_attestation_010;test;face;-0.91;-3.19;-2.42;0.68;4.0;87;table_sombre
+m03_attestation_010_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;162;245;100;99;m03;attestation;10;m03_attestation_010;test;face;-0.91;-3.19;-2.42;0.68;4.0;87;table_sombre
+m03_attestation_011_orig.jpg;authentiques;0;aucune;;;;;;;m03;attestation;11;m03_attestation_011;train;leger;-5.62;3.24;-3.82;0.68;4.28;90;bois
+m03_attestation_011_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;222;220;86;88;m03;attestation;11;m03_attestation_011;train;leger;-5.62;3.24;-3.82;0.68;4.28;90;bois
+m03_attestation_012_orig.jpg;authentiques;0;aucune;;;;;;;m03;attestation;12;m03_attestation_012;test;fort;3.11;25.91;-7.67;0.67;5.25;84;bois
+m03_attestation_012_faux_texte_modifie.jpg;falsifies;1;texte_modifie;matricule;Serif;479;700;53;26;m03;attestation;12;m03_attestation_012;test;fort;3.11;25.91;-7.67;0.67;5.25;84;bois
+m04_diplome_001_orig.jpg;authentiques;0;aucune;;;;;;;m04;diplome;1;m04_diplome_001;train;face;2.63;-1.25;1.47;0.72;4.67;84;tissu
+m04_diplome_001_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;07 AOÛT 2015;841;543;156;30;m04;diplome;1;m04_diplome_001;train;face;2.63;-1.25;1.47;0.72;4.67;84;tissu
+m04_diplome_002_orig.jpg;authentiques;0;aucune;;;;;;;m04;diplome;2;m04_diplome_002;train;leger;14.67;1.96;0.13;1.01;4.64;91;nappe_claire
+m04_diplome_002_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;rect;665;615;99;96;m04;diplome;2;m04_diplome_002;train;leger;14.67;1.96;0.13;1.01;4.64;91;nappe_claire
+m04_diplome_003_orig.jpg;authentiques;0;aucune;;;;;;;m04;diplome;3;m04_diplome_003;train;fort;-15.95;6.96;4.33;0.34;2.45;79;bureau_gris
+m04_diplome_003_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=-19 echelle=1.17;705;660;99;96;m04;diplome;3;m04_diplome_003;train;fort;-15.95;6.96;4.33;0.34;2.45;79;bureau_gris
+m04_diplome_004_orig.jpg;authentiques;0;aucune;;;;;;;m04;diplome;4;m04_diplome_004;test;face;0.04;-0.92;-2.7;0.08;1.53;94;table_sombre
+m04_diplome_004_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;21 AVRIL 2017;821;571;148;32;m04;diplome;4;m04_diplome_004;test;face;0.04;-0.92;-2.7;0.08;1.53;94;table_sombre
+m04_diplome_005_orig.jpg;authentiques;0;aucune;;;;;;;m04;diplome;5;m04_diplome_005;test;leger;-9.47;-5.78;-0.72;0.39;3.8;92;bois
+m04_diplome_005_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;1156;286;89;84;m04;diplome;5;m04_diplome_005;test;leger;-9.47;-5.78;-0.72;0.39;3.8;92;bois
+m04_diplome_006_orig.jpg;authentiques;0;aucune;;;;;;;m04;diplome;6;m04_diplome_006;val;fort;-13.44;20.46;-2.11;1.02;3.93;89;nappe_claire
+m04_diplome_006_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;nom;angle=-2.0 dx=6 dy=6;461;367;114;29;m04;diplome;6;m04_diplome_006;val;fort;-13.44;20.46;-2.11;1.02;3.93;89;nappe_claire
+m04_diplome_007_orig.jpg;authentiques;0;aucune;;;;;;;m04;diplome;7;m04_diplome_007;train;face;-2.88;-0.27;-2.91;0.93;3.3;82;bois
+m04_diplome_007_faux_zone_masquee.jpg;falsifies;1;zone_masquee;nom;DejaSans;307;362;213;50;m04;diplome;7;m04_diplome_007;train;face;-2.88;-0.27;-2.91;0.93;3.3;82;bois
+m04_diplome_008_orig.jpg;authentiques;0;aucune;;;;;;;m04;diplome;8;m04_diplome_008;train;leger;5.53;-6.85;4.46;1.23;5.14;89;table_sombre
+m04_diplome_008_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;rect;706;636;110;107;m04;diplome;8;m04_diplome_008;train;leger;5.53;-6.85;4.46;1.23;5.14;89;table_sombre
+m04_diplome_009_orig.jpg;authentiques;0;aucune;;;;;;;m04;diplome;9;m04_diplome_009;val;fort;18.92;20.49;-4.65;1.18;4.23;76;table_sombre
+m04_diplome_009_faux_texte_modifie.jpg;falsifies;1;texte_modifie;nom;Sans;399;412;171;37;m04;diplome;9;m04_diplome_009;val;fort;18.92;20.49;-4.65;1.18;4.23;76;table_sombre
+m04_diplome_010_orig.jpg;authentiques;0;aucune;;;;;;;m04;diplome;10;m04_diplome_010;train;face;-1.57;-0.71;-0.35;0.84;4.25;76;bois
+m04_diplome_010_faux_signature_collee.jpg;falsifies;1;signature_collee;signature_jury;rect;371;616;79;37;m04;diplome;10;m04_diplome_010;train;face;-1.57;-0.71;-0.35;0.84;4.25;76;bois
+m04_diplome_011_orig.jpg;authentiques;0;aucune;;;;;;;m04;diplome;11;m04_diplome_011;train;leger;1.21;5.17;-2.64;0.31;4.52;82;bois
+m04_diplome_011_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;encre;730;604;94;96;m04;diplome;11;m04_diplome_011;train;leger;1.21;5.17;-2.64;0.31;4.52;82;bois
+m04_diplome_012_orig.jpg;authentiques;0;aucune;;;;;;;m04;diplome;12;m04_diplome_012;train;fort;14.82;4.62;8.66;0.46;2.76;94;tissu
+m04_diplome_012_faux_signature_collee.jpg;falsifies;1;signature_collee;signature_jury;encre;361;543;71;36;m04;diplome;12;m04_diplome_012;train;fort;14.82;4.62;8.66;0.46;2.76;94;tissu
+m05_attestation_001_orig.jpg;authentiques;0;aucune;;;;;;;m05;attestation;1;m05_attestation_001;test;face;2.71;-1.87;0.85;0.96;3.94;90;nappe_claire
+m05_attestation_001_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;528;160;114;116;m05;attestation;1;m05_attestation_001;test;face;2.71;-1.87;0.85;0.96;3.94;90;nappe_claire
+m05_attestation_002_orig.jpg;authentiques;0;aucune;;;;;;;m05;attestation;2;m05_attestation_002;train;leger;-0.39;7.31;-0.94;0.94;3.01;89;nappe_claire
+m05_attestation_002_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;rect;183;933;106;108;m05;attestation;2;m05_attestation_002;train;leger;-0.39;7.31;-0.94;0.94;3.01;89;nappe_claire
+m05_attestation_003_orig.jpg;authentiques;0;aucune;;;;;;;m05;attestation;3;m05_attestation_003;train;fort;-19.66;-4.26;2.09;1.29;2.58;81;tissu
+m05_attestation_003_faux_zone_masquee.jpg;falsifies;1;zone_masquee;nom;SerifI;341;628;244;37;m05;attestation;3;m05_attestation_003;train;fort;-19.66;-4.26;2.09;1.29;2.58;81;tissu
+m05_attestation_004_orig.jpg;authentiques;0;aucune;;;;;;;m05;attestation;4;m05_attestation_004;train;face;-0.14;-0.24;2.06;0.6;1.81;91;table_sombre
+m05_attestation_004_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;rect;167;846;118;118;m05;attestation;4;m05_attestation_004;train;face;-0.14;-0.24;2.06;0.6;1.81;91;table_sombre
+m05_attestation_005_orig.jpg;authentiques;0;aucune;;;;;;;m05;attestation;5;m05_attestation_005;val;leger;13.13;4.71;-2.67;1.05;4.85;80;tissu
+m05_attestation_005_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;05/12/2019;766;738;109;38;m05;attestation;5;m05_attestation_005;val;leger;13.13;4.71;-2.67;1.05;4.85;80;tissu
+m05_attestation_006_orig.jpg;authentiques;0;aucune;;;;;;;m05;attestation;6;m05_attestation_006;train;fort;13.17;8.96;1.68;1.27;3.7;75;bureau_gris
+m05_attestation_006_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;encre;782;823;153;148;m05;attestation;6;m05_attestation_006;train;fort;13.17;8.96;1.68;1.27;3.7;75;bureau_gris
+m05_attestation_007_orig.jpg;authentiques;0;aucune;;;;;;;m05;attestation;7;m05_attestation_007;train;face;-0.24;-0.18;-0.97;1.07;3.65;93;bureau_gris
+m05_attestation_007_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;522;264;103;103;m05;attestation;7;m05_attestation_007;train;face;-0.24;-0.18;-0.97;1.07;3.65;93;bureau_gris
+m05_attestation_008_orig.jpg;authentiques;0;aucune;;;;;;;m05;attestation;8;m05_attestation_008;train;leger;5.98;-5.89;4.72;0.45;3.21;72;table_sombre
+m05_attestation_008_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;04/04/2022;742;740;104;41;m05;attestation;8;m05_attestation_008;train;leger;5.98;-5.89;4.72;0.45;3.21;72;table_sombre
+m05_attestation_009_orig.jpg;authentiques;0;aucune;;;;;;;m05;attestation;9;m05_attestation_009;val;fort;-9.64;-21.99;-8.0;1.03;1.62;74;table_sombre
+m05_attestation_009_faux_signature_collee.jpg;falsifies;1;signature_collee;signature;rect;751;821;132;86;m05;attestation;9;m05_attestation_009;val;fort;-9.64;-21.99;-8.0;1.03;1.62;74;table_sombre
+m05_attestation_010_orig.jpg;authentiques;0;aucune;;;;;;;m05;attestation;10;m05_attestation_010;train;face;-3.31;-0.95;-1.18;0.59;4.3;80;tissu
+m05_attestation_010_faux_texte_modifie.jpg;falsifies;1;texte_modifie;specialite;SansB;503;646;152;27;m05;attestation;10;m05_attestation_010;train;face;-3.31;-0.95;-1.18;0.59;4.3;80;tissu
+m05_attestation_011_orig.jpg;authentiques;0;aucune;;;;;;;m05;attestation;11;m05_attestation_011;train;leger;10.41;5.63;-5.01;0.13;3.62;79;tissu
+m05_attestation_011_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=41 echelle=1.13;235;903;103;102;m05;attestation;11;m05_attestation_011;train;leger;10.41;5.63;-5.01;0.13;3.62;79;tissu
+m05_attestation_012_orig.jpg;authentiques;0;aucune;;;;;;;m05;attestation;12;m05_attestation_012;test;fort;-20.04;16.6;2.98;0.48;4.51;80;table_sombre
+m05_attestation_012_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;date_deliv;angle=-2.0 dx=3 dy=-7;775;783;110;41;m05;attestation;12;m05_attestation_012;test;fort;-20.04;16.6;2.98;0.48;4.51;80;table_sombre
+m06_diplome_001_orig.jpg;authentiques;0;aucune;;;;;;;m06;diplome;1;m06_diplome_001;train;face;-0.52;0.55;-0.73;0.86;4.23;90;bois
+m06_diplome_001_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;date_deliv;angle=-2.8 dx=15 dy=8;637;584;233;36;m06;diplome;1;m06_diplome_001;train;face;-0.52;0.55;-0.73;0.86;4.23;90;bois
+m06_diplome_002_orig.jpg;authentiques;0;aucune;;;;;;;m06;diplome;2;m06_diplome_002;train;leger;-4.78;11.49;3.23;0.43;4.54;86;bois
+m06_diplome_002_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=44 echelle=0.92;1180;806;112;107;m06;diplome;2;m06_diplome_002;train;leger;-4.78;11.49;3.23;0.43;4.54;86;bois
+m06_diplome_003_orig.jpg;authentiques;0;aucune;;;;;;;m06;diplome;3;m06_diplome_003;test;fort;-20.01;-7.94;4.01;0.58;4.58;85;bois
+m06_diplome_003_faux_zone_masquee.jpg;falsifies;1;zone_masquee;mention;Chorus;871;548;145;46;m06;diplome;3;m06_diplome_003;test;fort;-20.01;-7.94;4.01;0.58;4.58;85;bois
+m06_diplome_004_orig.jpg;authentiques;0;aucune;;;;;;;m06;diplome;4;m06_diplome_004;train;face;-4.43;0.39;2.49;1.07;2.93;92;nappe_claire
+m06_diplome_004_faux_zone_masquee.jpg;falsifies;1;zone_masquee;nom;Chorus;330;385;980;134;m06;diplome;4;m06_diplome_004;train;face;-4.43;0.39;2.49;1.07;2.93;92;nappe_claire
+m06_diplome_005_orig.jpg;authentiques;0;aucune;;;;;;;m06;diplome;5;m06_diplome_005;train;leger;10.3;-1.43;3.32;0.53;4.35;80;nappe_claire
+m06_diplome_005_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;290;189;111;115;m06;diplome;5;m06_diplome_005;train;leger;10.3;-1.43;3.32;0.53;4.35;80;nappe_claire
+m06_diplome_006_orig.jpg;authentiques;0;aucune;;;;;;;m06;diplome;6;m06_diplome_006;train;fort;18.12;5.25;2.55;0.44;3.25;79;bureau_gris
+m06_diplome_006_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;286;260;115;113;m06;diplome;6;m06_diplome_006;train;fort;18.12;5.25;2.55;0.44;3.25;79;bureau_gris
+m06_diplome_007_orig.jpg;authentiques;0;aucune;;;;;;;m06;diplome;7;m06_diplome_007;val;face;-1.84;-2.39;-1.63;1.21;4.96;91;bureau_gris
+m06_diplome_007_faux_texte_modifie.jpg;falsifies;1;texte_modifie;note;SerifB;836;630;75;26;m06;diplome;7;m06_diplome_007;val;face;-1.84;-2.39;-1.63;1.21;4.96;91;bureau_gris
+m06_diplome_008_orig.jpg;authentiques;0;aucune;;;;;;;m06;diplome;8;m06_diplome_008;test;leger;-2.55;10.92;2.95;0.72;5.35;86;nappe_claire
+m06_diplome_008_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;Délivré à Kalinda le 28 mars 2025;653;650;209;29;m06;diplome;8;m06_diplome_008;test;leger;-2.55;10.92;2.95;0.72;5.35;86;nappe_claire
+m06_diplome_009_orig.jpg;authentiques;0;aucune;;;;;;;m06;diplome;9;m06_diplome_009;train;fort;16.26;-8.99;5.88;0.58;3.58;85;tissu
+m06_diplome_009_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;nom;angle=-3.3 dx=11 dy=3;427;408;791;188;m06;diplome;9;m06_diplome_009;train;fort;16.26;-8.99;5.88;0.58;3.58;85;tissu
+m06_diplome_010_orig.jpg;authentiques;0;aucune;;;;;;;m06;diplome;10;m06_diplome_010;train;face;0.06;0.73;-1.08;0.93;1.75;88;tissu
+m06_diplome_010_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;numero;angle=1.4 dx=13 dy=4;1185;913;121;24;m06;diplome;10;m06_diplome_010;train;face;0.06;0.73;-1.08;0.93;1.75;88;tissu
+m06_diplome_011_orig.jpg;authentiques;0;aucune;;;;;;;m06;diplome;11;m06_diplome_011;val;leger;10.49;-4.13;-5.74;0.37;3.15;94;nappe_claire
+m06_diplome_011_faux_signature_collee.jpg;falsifies;1;signature_collee;signature;encre;508;810;148;79;m06;diplome;11;m06_diplome_011;val;leger;10.49;-4.13;-5.74;0.37;3.15;94;nappe_claire
+m06_diplome_012_orig.jpg;authentiques;0;aucune;;;;;;;m06;diplome;12;m06_diplome_012;train;fort;-9.57;25.1;-0.74;0.93;4.27;91;table_sombre
+m06_diplome_012_faux_texte_modifie.jpg;falsifies;1;texte_modifie;note;CrimsonB;756;606;64;23;m06;diplome;12;m06_diplome_012;train;fort;-9.57;25.1;-0.74;0.93;4.27;91;table_sombre
+m07_diplome_001_orig.jpg;authentiques;0;aucune;;;;;;;m07;diplome;1;m07_diplome_001;train;face;-1.9;-3.57;1.95;0.6;2.26;73;tissu
+m07_diplome_001_faux_zone_masquee.jpg;falsifies;1;zone_masquee;nom;Chorus;418;378;681;101;m07;diplome;1;m07_diplome_001;train;face;-1.9;-3.57;1.95;0.6;2.26;73;tissu
+m07_diplome_002_orig.jpg;authentiques;0;aucune;;;;;;;m07;diplome;2;m07_diplome_002;val;leger;5.46;-6.41;-8.09;0.04;4.13;84;tissu
+m07_diplome_002_faux_zone_masquee.jpg;falsifies;1;zone_masquee;mention;Chorus;623;569;340;76;m07;diplome;2;m07_diplome_002;val;leger;5.46;-6.41;-8.09;0.04;4.13;84;tissu
+m07_diplome_003_orig.jpg;authentiques;0;aucune;;;;;;;m07;diplome;3;m07_diplome_003;train;fort;11.88;10.85;-0.19;1.21;3.29;73;bureau_gris
+m07_diplome_003_faux_signature_collee.jpg;falsifies;1;signature_collee;signature_ia;encre;1018;756;157;69;m07;diplome;3;m07_diplome_003;train;fort;11.88;10.85;-0.19;1.21;3.29;73;bureau_gris
+m07_diplome_004_orig.jpg;authentiques;0;aucune;;;;;;;m07;diplome;4;m07_diplome_004;val;face;0.76;2.02;-2.67;0.13;1.99;89;table_sombre
+m07_diplome_004_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;679;209;162;91;m07;diplome;4;m07_diplome_004;val;face;0.76;2.02;-2.67;0.13;1.99;89;table_sombre
+m07_diplome_005_orig.jpg;authentiques;0;aucune;;;;;;;m07;diplome;5;m07_diplome_005;test;leger;-6.57;-4.1;-1.98;0.33;2.44;82;bureau_gris
+m07_diplome_005_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;666;247;148;76;m07;diplome;5;m07_diplome_005;test;leger;-6.57;-4.1;-1.98;0.33;2.44;82;bureau_gris
+m07_diplome_006_orig.jpg;authentiques;0;aucune;;;;;;;m07;diplome;6;m07_diplome_006;train;fort;-25.1;-11.15;-0.73;0.3;3.37;81;bois
+m07_diplome_006_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=-18 echelle=0.90;564;814;102;99;m07;diplome;6;m07_diplome_006;train;fort;-25.1;-11.15;-0.73;0.3;3.37;81;bois
+m07_diplome_007_orig.jpg;authentiques;0;aucune;;;;;;;m07;diplome;7;m07_diplome_007;train;face;3.71;1.64;1.79;0.09;1.7;73;table_sombre
+m07_diplome_007_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;date_deliv;angle=-3.2 dx=-7 dy=5;727;565;179;39;m07;diplome;7;m07_diplome_007;train;face;3.71;1.64;1.79;0.09;1.7;73;table_sombre
+m07_diplome_008_orig.jpg;authentiques;0;aucune;;;;;;;m07;diplome;8;m07_diplome_008;train;leger;-5.85;-12.36;4.71;0.37;3.49;83;bois
+m07_diplome_008_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;numero;angle=2.8 dx=3 dy=4;1154;996;127;26;m07;diplome;8;m07_diplome_008;train;leger;-5.85;-12.36;4.71;0.37;3.49;83;bois
+m07_diplome_009_orig.jpg;authentiques;0;aucune;;;;;;;m07;diplome;9;m07_diplome_009;test;fort;-5.66;14.25;-2.04;0.91;1.7;85;table_sombre
+m07_diplome_009_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=-20 echelle=1.00;616;748;87;92;m07;diplome;9;m07_diplome_009;test;fort;-5.66;14.25;-2.04;0.91;1.7;85;table_sombre
+m07_diplome_010_orig.jpg;authentiques;0;aucune;;;;;;;m07;diplome;10;m07_diplome_010;train;face;0.17;-1.24;-2.21;0.98;2.34;81;bureau_gris
+m07_diplome_010_faux_zone_masquee.jpg;falsifies;1;zone_masquee;mention;DejaSans;624;522;384;46;m07;diplome;10;m07_diplome_010;train;face;0.17;-1.24;-2.21;0.98;2.34;81;bureau_gris
+m07_diplome_011_orig.jpg;authentiques;0;aucune;;;;;;;m07;diplome;11;m07_diplome_011;train;leger;-3.84;11.57;1.76;0.41;3.62;87;nappe_claire
+m07_diplome_011_faux_texte_modifie.jpg;falsifies;1;texte_modifie;naiss;Crimson;564;469;445;28;m07;diplome;11;m07_diplome_011;train;leger;-3.84;11.57;1.76;0.41;3.62;87;nappe_claire
+m07_diplome_012_orig.jpg;authentiques;0;aucune;;;;;;;m07;diplome;12;m07_diplome_012;train;fort;-1.08;-17.46;6.62;0.95;5.01;76;tissu
+m07_diplome_012_faux_texte_modifie.jpg;falsifies;1;texte_modifie;nom;Poppins;613;360;446;99;m07;diplome;12;m07_diplome_012;train;fort;-1.08;-17.46;6.62;0.95;5.01;76;tissu
+m08_diplome_001_orig.jpg;authentiques;0;aucune;;;;;;;m08;diplome;1;m08_diplome_001;test;face;3.5;-1.14;1.21;0.42;3.98;87;tissu
+m08_diplome_001_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;lieu;angle=1.6 dx=-12 dy=4;828;528;78;36;m08;diplome;1;m08_diplome_001;test;face;3.5;-1.14;1.21;0.42;3.98;87;tissu
+m08_diplome_002_orig.jpg;authentiques;0;aucune;;;;;;;m08;diplome;2;m08_diplome_002;train;leger;10.61;-0.12;7.73;0.57;4.01;82;bois
+m08_diplome_002_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;250;134;115;122;m08;diplome;2;m08_diplome_002;train;leger;10.61;-0.12;7.73;0.57;4.01;82;bois
+m08_diplome_003_orig.jpg;authentiques;0;aucune;;;;;;;m08;diplome;3;m08_diplome_003;train;fort;2.91;-15.01;-3.46;0.38;3.67;74;bureau_gris
+m08_diplome_003_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=26 echelle=1.12;1085;851;92;102;m08;diplome;3;m08_diplome_003;train;fort;2.91;-15.01;-3.46;0.38;3.67;74;bureau_gris
+m08_diplome_004_orig.jpg;authentiques;0;aucune;;;;;;;m08;diplome;4;m08_diplome_004;val;face;2.71;0.26;-1.05;0.52;3.8;77;nappe_claire
+m08_diplome_004_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;Taliba, le 09/06/2019;1201;680;145;22;m08;diplome;4;m08_diplome_004;val;face;2.71;0.26;-1.05;0.52;3.8;77;nappe_claire
+m08_diplome_005_orig.jpg;authentiques;0;aucune;;;;;;;m08;diplome;5;m08_diplome_005;train;leger;3.12;-7.43;-1.13;0.23;2.73;84;bois
+m08_diplome_005_faux_zone_masquee.jpg;falsifies;1;zone_masquee;naiss;Chorus;623;463;110;42;m08;diplome;5;m08_diplome_005;train;leger;3.12;-7.43;-1.13;0.23;2.73;84;bois
+m08_diplome_006_orig.jpg;authentiques;0;aucune;;;;;;;m08;diplome;6;m08_diplome_006;train;fort;21.46;4.56;3.95;0.23;3.6;81;nappe_claire
+m08_diplome_006_faux_zone_masquee.jpg;falsifies;1;zone_masquee;nom;DejaSans;672;459;243;54;m08;diplome;6;m08_diplome_006;train;fort;21.46;4.56;3.95;0.23;3.6;81;nappe_claire
+m08_diplome_007_orig.jpg;authentiques;0;aucune;;;;;;;m08;diplome;7;m08_diplome_007;train;face;2.98;-0.01;1.84;0.5;2.03;92;tissu
+m08_diplome_007_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=36 echelle=0.91;1065;824;118;114;m08;diplome;7;m08_diplome_007;train;face;2.98;-0.01;1.84;0.5;2.03;92;tissu
+m08_diplome_008_orig.jpg;authentiques;0;aucune;;;;;;;m08;diplome;8;m08_diplome_008;train;leger;-0.47;-7.23;-2.05;1.04;4.14;76;bureau_gris
+m08_diplome_008_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;encre;1117;831;112;116;m08;diplome;8;m08_diplome_008;train;leger;-0.47;-7.23;-2.05;1.04;4.14;76;bureau_gris
+m08_diplome_009_orig.jpg;authentiques;0;aucune;;;;;;;m08;diplome;9;m08_diplome_009;val;fort;13.37;8.46;7.59;0.16;4.75;81;nappe_claire
+m08_diplome_009_faux_signature_collee.jpg;falsifies;1;signature_collee;signature;rect;1147;866;168;95;m08;diplome;9;m08_diplome_009;val;fort;13.37;8.46;7.59;0.16;4.75;81;nappe_claire
+m08_diplome_010_orig.jpg;authentiques;0;aucune;;;;;;;m08;diplome;10;m08_diplome_010;test;face;0.01;0.01;2.59;0.21;3.42;72;bois
+m08_diplome_010_faux_signature_collee.jpg;falsifies;1;signature_collee;signature;encre;1109;845;173;96;m08;diplome;10;m08_diplome_010;test;face;0.01;0.01;2.59;0.21;3.42;72;bois
+m08_diplome_011_orig.jpg;authentiques;0;aucune;;;;;;;m08;diplome;11;m08_diplome_011;train;leger;1.29;-4.9;1.09;0.33;4.41;85;tissu
+m08_diplome_011_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;187;151;129;128;m08;diplome;11;m08_diplome_011;train;leger;1.29;-4.9;1.09;0.33;4.41;85;tissu
+m08_diplome_012_orig.jpg;authentiques;0;aucune;;;;;;;m08;diplome;12;m08_diplome_012;train;fort;25.88;-10.11;-2.28;1.04;5.5;73;bois
+m08_diplome_012_faux_zone_masquee.jpg;falsifies;1;zone_masquee;naiss;DejaSans;663;506;119;36;m08;diplome;12;m08_diplome_012;train;fort;25.88;-10.11;-2.28;1.04;5.5;73;bois
+m09_attestation_001_orig.jpg;authentiques;0;aucune;;;;;;;m09;attestation;1;m09_attestation_001;train;face;-0.75;-1.94;-1.17;0.24;3.43;85;nappe_claire
+m09_attestation_001_faux_texte_modifie.jpg;falsifies;1;texte_modifie;specialite;SerifI;254;692;212;27;m09;attestation;1;m09_attestation_001;train;face;-0.75;-1.94;-1.17;0.24;3.43;85;nappe_claire
+m09_attestation_002_orig.jpg;authentiques;0;aucune;;;;;;;m09;attestation;2;m09_attestation_002;train;leger;-8.11;-5.14;-2.72;0.98;3.79;87;tissu
+m09_attestation_002_faux_cachet_tourne.jpg;falsifies;1;cachet_tourne;cachet;angle=-26 echelle=1.16;809;963;102;102;m09;attestation;2;m09_attestation_002;train;leger;-8.11;-5.14;-2.72;0.98;3.79;87;tissu
+m09_attestation_003_orig.jpg;authentiques;0;aucune;;;;;;;m09;attestation;3;m09_attestation_003;val;fort;-10.46;-11.86;0.1;0.49;5.45;77;bureau_gris
+m09_attestation_003_faux_texte_modifie.jpg;falsifies;1;texte_modifie;mention;SansB;236;771;78;19;m09;attestation;3;m09_attestation_003;val;fort;-10.46;-11.86;0.1;0.49;5.45;77;bureau_gris
+m09_attestation_004_orig.jpg;authentiques;0;aucune;;;;;;;m09;attestation;4;m09_attestation_004;val;face;0.14;-0.43;-0.27;0.89;2.49;84;table_sombre
+m09_attestation_004_faux_signature_collee.jpg;falsifies;1;signature_collee;signature;encre;759;1010;129;67;m09;attestation;4;m09_attestation_004;val;face;0.14;-0.43;-0.27;0.89;2.49;84;table_sombre
+m09_attestation_005_orig.jpg;authentiques;0;aucune;;;;;;;m09;attestation;5;m09_attestation_005;test;leger;-4.25;-12.45;-6.7;0.16;4.34;91;table_sombre
+m09_attestation_005_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;encre;808;962;87;88;m09;attestation;5;m09_attestation_005;test;leger;-4.25;-12.45;-6.7;0.16;4.34;91;table_sombre
+m09_attestation_006_orig.jpg;authentiques;0;aucune;;;;;;;m09;attestation;6;m09_attestation_006;test;fort;-21.49;7.07;-7.74;1.09;1.84;87;bureau_gris
+m09_attestation_006_faux_texte_desaligne.jpg;falsifies;1;texte_desaligne;specialite;angle=3.3 dx=17 dy=3;240;818;94;31;m09;attestation;6;m09_attestation_006;test;fort;-21.49;7.07;-7.74;1.09;1.84;87;bureau_gris
+m09_attestation_007_orig.jpg;authentiques;0;aucune;;;;;;;m09;attestation;7;m09_attestation_007;train;face;-3.62;0.18;0.64;1.02;3.28;73;table_sombre
+m09_attestation_007_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;250;236;95;94;m09;attestation;7;m09_attestation_007;train;face;-3.62;0.18;0.64;1.02;3.28;73;table_sombre
+m09_attestation_008_orig.jpg;authentiques;0;aucune;;;;;;;m09;attestation;8;m09_attestation_008;train;leger;0.28;-7.27;-3.82;0.29;4.28;78;bois
+m09_attestation_008_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;rect;793;903;99;99;m09;attestation;8;m09_attestation_008;train;leger;0.28;-7.27;-3.82;0.29;4.28;78;bois
+m09_attestation_009_orig.jpg;authentiques;0;aucune;;;;;;;m09;attestation;9;m09_attestation_009;train;fort;24.43;-4.24;4.12;0.91;5.12;85;nappe_claire
+m09_attestation_009_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;13 NOVEMBRE 2023;810;851;116;21;m09;attestation;9;m09_attestation_009;train;fort;24.43;-4.24;4.12;0.91;5.12;85;nappe_claire
+m09_attestation_010_orig.jpg;authentiques;0;aucune;;;;;;;m09;attestation;10;m09_attestation_010;train;face;-1.12;-4.22;-1.94;0.9;3.72;90;nappe_claire
+m09_attestation_010_faux_zone_masquee.jpg;falsifies;1;zone_masquee;nom;SerifI;421;543;211;26;m09;attestation;10;m09_attestation_010;train;face;-1.12;-4.22;-1.94;0.9;3.72;90;nappe_claire
+m09_attestation_011_orig.jpg;authentiques;0;aucune;;;;;;;m09;attestation;11;m09_attestation_011;train;leger;-1.09;-8.0;2.53;0.63;2.55;86;tissu
+m09_attestation_011_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;15 JUILLET 2022;827;950;103;18;m09;attestation;11;m09_attestation_011;train;leger;-1.09;-8.0;2.53;0.63;2.55;86;tissu
+m09_attestation_012_orig.jpg;authentiques;0;aucune;;;;;;;m09;attestation;12;m09_attestation_012;train;fort;-4.57;16.48;-1.31;0.02;4.84;74;table_sombre
+m09_attestation_012_faux_zone_masquee.jpg;falsifies;1;zone_masquee;nom;Sans;467;617;171;33;m09;attestation;12;m09_attestation_012;train;fort;-4.57;16.48;-1.31;0.02;4.84;74;table_sombre
+m10_attestation_001_orig.jpg;authentiques;0;aucune;;;;;;;m10;attestation;1;m10_attestation_001;train;face;-0.01;-1.49;-1.12;0.06;3.52;80;tissu
+m10_attestation_001_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;225;243;111;110;m10;attestation;1;m10_attestation_001;train;face;-0.01;-1.49;-1.12;0.06;3.52;80;tissu
+m10_attestation_002_orig.jpg;authentiques;0;aucune;;;;;;;m10;attestation;2;m10_attestation_002;train;leger;6.84;-7.86;6.21;0.94;4.89;77;table_sombre
+m10_attestation_002_faux_signature_collee.jpg;falsifies;1;signature_collee;signature;encre;1071;876;157;91;m10;attestation;2;m10_attestation_002;train;leger;6.84;-7.86;6.21;0.94;4.89;77;table_sombre
+m10_attestation_003_orig.jpg;authentiques;0;aucune;;;;;;;m10;attestation;3;m10_attestation_003;val;fort;-2.75;25.02;7.97;1.23;3.11;76;nappe_claire
+m10_attestation_003_faux_texte_modifie.jpg;falsifies;1;texte_modifie;naiss;Sans;606;504;137;36;m10;attestation;3;m10_attestation_003;val;fort;-2.75;25.02;7.97;1.23;3.11;76;nappe_claire
+m10_attestation_004_orig.jpg;authentiques;0;aucune;;;;;;;m10;attestation;4;m10_attestation_004;train;face;0.73;0.11;0.32;1.28;2.19;81;bois
+m10_attestation_004_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;Fait à Sakaro, le 26 novembre 2024;1080;811;249;23;m10;attestation;4;m10_attestation_004;train;face;0.73;0.11;0.32;1.28;2.19;81;bois
+m10_attestation_005_orig.jpg;authentiques;0;aucune;;;;;;;m10;attestation;5;m10_attestation_005;train;leger;-4.31;4.46;0.84;0.12;2.8;85;tissu
+m10_attestation_005_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;encre;1105;806;115;114;m10;attestation;5;m10_attestation_005;train;leger;-4.31;4.46;0.84;0.12;2.8;85;tissu
+m10_attestation_006_orig.jpg;authentiques;0;aucune;;;;;;;m10;attestation;6;m10_attestation_006;train;fort;-10.34;16.83;9.0;1.25;4.04;87;bois
+m10_attestation_006_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;Fait à Sakaro, le 19 février 2016;973;829;225;60;m10;attestation;6;m10_attestation_006;train;fort;-10.34;16.83;9.0;1.25;4.04;87;bois
+m10_attestation_007_orig.jpg;authentiques;0;aucune;;;;;;;m10;attestation;7;m10_attestation_007;train;face;-3.75;2.24;0.3;1.11;3.78;79;bois
+m10_attestation_007_faux_logo_remplace.jpg;falsifies;1;logo_remplace;logo;rect;266;262;102;99;m10;attestation;7;m10_attestation_007;train;face;-3.75;2.24;0.3;1.11;3.78;79;bois
+m10_attestation_008_orig.jpg;authentiques;0;aucune;;;;;;;m10;attestation;8;m10_attestation_008;test;leger;-2.88;6.51;0.18;1.09;1.84;76;bois
+m10_attestation_008_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;encre;1125;869;117;117;m10;attestation;8;m10_attestation_008;test;leger;-2.88;6.51;0.18;1.09;1.84;76;bois
+m10_attestation_009_orig.jpg;authentiques;0;aucune;;;;;;;m10;attestation;9;m10_attestation_009;train;fort;14.33;9.36;4.57;0.19;3.74;82;nappe_claire
+m10_attestation_009_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;Fait à Sakaro, le 26 octobre 2016;1078;770;244;40;m10;attestation;9;m10_attestation_009;train;fort;14.33;9.36;4.57;0.19;3.74;82;nappe_claire
+m10_attestation_010_orig.jpg;authentiques;0;aucune;;;;;;;m10;attestation;10;m10_attestation_010;test;face;-1.1;4.53;1.49;0.03;3.12;77;table_sombre
+m10_attestation_010_faux_date_incoherente.jpg;falsifies;1;date_incoherente;date_deliv;Fait à Sakaro, le 29 octobre 2015;1154;845;245;30;m10;attestation;10;m10_attestation_010;test;face;-1.1;4.53;1.49;0.03;3.12;77;table_sombre
+m10_attestation_011_orig.jpg;authentiques;0;aucune;;;;;;;m10;attestation;11;m10_attestation_011;val;leger;-10.98;6.89;1.35;0.58;1.6;91;tissu
+m10_attestation_011_faux_signature_collee.jpg;falsifies;1;signature_collee;signature_titulaire;encre;334;903;129;67;m10;attestation;11;m10_attestation_011;val;leger;-10.98;6.89;1.35;0.58;1.6;91;tissu
+m10_attestation_012_orig.jpg;authentiques;0;aucune;;;;;;;m10;attestation;12;m10_attestation_012;train;fort;-12.53;23.82;-6.85;0.25;1.65;94;bois
+m10_attestation_012_faux_cachet_colle.jpg;falsifies;1;cachet_colle;cachet;rect;1125;795;132;131;m10;attestation;12;m10_attestation_012;train;fort;-12.53;23.82;-6.85;0.25;1.65;94;bois
