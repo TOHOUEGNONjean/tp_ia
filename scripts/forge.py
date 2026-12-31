@@ -99,14 +99,14 @@ def champs(regions, keys):
     return [r for r in regions if r["kind"] == "text" and r["key"] in keys and not r.get("boxed")]
 
 
-def coller(img, crop, box, mode, rng):
+def coller(img, crop, box, mode, rng, sc_range=(.92, 1.08), off=6):
     """Colle un élément dans box. mode 'rect' : avec son fond ; 'encre' : multiplication (seule l'encre se dépose)."""
     h, w = img.shape[:2]
     bw, bh = box[2] - box[0], box[3] - box[1]
-    sc = rng.uniform(.92, 1.08)
+    sc = rng.uniform(*sc_range)
     cw, ch = max(4, int(bw * sc)), max(4, int(bh * sc))
     crop = cv2.resize(crop, (cw, ch), interpolation=cv2.INTER_AREA)
-    x0 = box[0] + (bw - cw) // 2 + int(rng.integers(-6, 7)); y0 = box[1] + (bh - ch) // 2 + int(rng.integers(-6, 7))
+    x0 = box[0] + (bw - cw) // 2 + int(rng.integers(-off, off + 1)); y0 = box[1] + (bh - ch) // 2 + int(rng.integers(-off, off + 1))
     x0, y0 = max(0, min(w - cw, x0)), max(0, min(h - ch, y0))
     roi = img[y0:y0 + ch, x0:x0 + cw]
     if mode == "rect":
@@ -119,31 +119,35 @@ def coller(img, crop, box, mode, rng):
     return [x0, y0, x0 + cw, y0 + ch]
 
 
-def falsifier(flat, regions, p, Hpt, ftype, biblio, model_id, rng):
+def falsifier(flat, regions, p, Hpt, ftype, biblio, model_id, rng, niveau="discret"):
     """Renvoie (image falsifiée, champ visé, détail). biblio : éléments d'autres documents {kind: [(model_id, crop)]}."""
     rng = R(int(rng.integers(0, 2**31 - 1)))
     img = flat.copy(); h, w = img.shape[:2]
+    V = niveau == "visible"
     if ftype in ("texte_modifie", "zone_masquee"):
         cands = champs(regions, ["nom", "mention", "note", "matricule", "specialite", "naiss"])
         rng.shuffle(cands)
         for reg in cands:
             new = nouvelle_valeur(reg, p, rng)
             if not new: continue
-            box = clamp(px_box(reg["bbox"], Hpt, 2), w, h)
+            box = clamp(px_box(reg["bbox"], Hpt, 5 if V else 2), w, h)
             if ftype == "texte_modifie":
                 effacer(img, box, couleur_fond(img, box))
-                if rng.random() < .6: fn, mul = rng.choice([f for f in AUTRES_POLICES if f != reg["font"]]), rng.uniform(.92, 1.06)
+                autre = [f for f in AUTRES_POLICES if f != reg["font"]]
+                if V: fn, mul = rng.choice(autre), rng.uniform(.82, 1.18)
+                elif rng.random() < .6: fn, mul = rng.choice(autre), rng.uniform(.92, 1.06)
                 else: fn, mul = reg["font"], rng.uniform(.95, 1.05)
-                col = tuple(int(np.clip(c + rng.integers(-25, 26), 0, 255)) for c in hex2bgr(reg["color"]))
-                img = dessiner_texte(img, reg, new, Hpt, fn, mul, col)
+                j = 70 if V else 25
+                col = tuple(int(np.clip(c + rng.integers(-j, j + 1), 0, 255)) for c in hex2bgr(reg["color"]))
+                img = dessiner_texte(img, reg, new, Hpt, fn, mul, col, dy=int(rng.integers(-4, 5)) if V else 0)
                 return img, ftype, reg["key"], f"{fn}"
             else:
-                pad = int(rng.integers(3, 8))
+                pad = int(rng.integers(8, 17)) if V else int(rng.integers(3, 8))
                 pts = np.array([[box[0] - pad + rng.integers(-3, 4), box[1] - pad + rng.integers(-2, 3)],
                                 [box[2] + pad + rng.integers(-3, 4), box[1] - pad + rng.integers(-2, 3)],
                                 [box[2] + pad + rng.integers(-3, 4), box[3] + pad + rng.integers(-2, 3)],
                                 [box[0] - pad + rng.integers(-3, 4), box[3] + pad + rng.integers(-2, 3)]], np.int32)
-                blanc = tuple(int(v) for v in rng.integers(236, 252, 3))
+                blanc = tuple(int(v) for v in (rng.integers(248, 256, 3) if V else rng.integers(236, 252, 3)))
                 cv2.fillPoly(img, [pts], blanc)
                 fn = rng.choice(["Chorus", "Sans", "SerifI", "DejaSans"])
                 col = rng.choice([(140, 40, 20), (30, 30, 30), (160, 60, 30)])
@@ -157,9 +161,10 @@ def falsifier(flat, regions, p, Hpt, ftype, biblio, model_id, rng):
         bg = couleur_fond(img, box)
         crop = Image.fromarray(img[box[1]:box[3], box[0]:box[2], ::-1].copy())
         effacer(img, box, bg)
-        ang = float(rng.choice([-1, 1]) * rng.uniform(.8, 3.5))
+        ang = float(rng.choice([-1, 1]) * (rng.uniform(3, 7) if V else rng.uniform(.8, 3.5)))
         crop = crop.rotate(ang, expand=True, fillcolor=(bg[2], bg[1], bg[0]), resample=Image.BICUBIC)
-        dx = int(rng.choice([-1, 1]) * rng.integers(3, 18)); dy = int(rng.choice([-1, 1]) * rng.integers(3, 9))
+        dx = int(rng.choice([-1, 1]) * (rng.integers(12, 36) if V else rng.integers(3, 18)))
+        dy = int(rng.choice([-1, 1]) * (rng.integers(6, 16) if V else rng.integers(3, 9)))
         x0 = max(0, min(w - crop.width, box[0] + dx)); y0 = max(0, min(h - crop.height, box[1] + dy))
         img[y0:y0 + crop.height, x0:x0 + crop.width] = np.array(crop)[..., ::-1]
         return img, ftype, reg["key"], f"angle={ang:.1f} dx={dx} dy={dy}"
@@ -168,7 +173,11 @@ def falsifier(flat, regions, p, Hpt, ftype, biblio, model_id, rng):
         new = nouvelle_valeur(reg, p, rng)
         box = clamp(px_box(reg["bbox"], Hpt, 2), w, h)
         effacer(img, box, couleur_fond(img, box))
-        img = dessiner_texte(img, reg, new, Hpt)
+        if V:
+            col = tuple(int(np.clip(c + rng.integers(-60, 61), 0, 255)) for c in hex2bgr(reg["color"]))
+            img = dessiner_texte(img, reg, new, Hpt, rng.choice([f for f in AUTRES_POLICES if f != reg["font"]]), rng.uniform(.88, 1.12), col)
+        else:
+            img = dessiner_texte(img, reg, new, Hpt)
         return img, ftype, "date_deliv", new
     if ftype in ("cachet_colle", "cachet_tourne", "signature_collee", "logo_remplace"):
         kind = {"cachet_colle": "stamp", "cachet_tourne": "stamp", "signature_collee": "signature", "logo_remplace": "logo"}[ftype]
@@ -178,8 +187,9 @@ def falsifier(flat, regions, p, Hpt, ftype, biblio, model_id, rng):
         bg = couleur_fond(img, box)
         if ftype == "cachet_tourne":
             crop = img[box[1]:box[3], box[0]:box[2]].copy()
-            effacer(img, box, bg) if rng.random() < .7 else None
-            ang = float(rng.choice([-1, 1]) * rng.uniform(15, 45)); sc = float(rng.uniform(.85, 1.2))
+            effacer(img, box, bg) if rng.random() < (.4 if V else .7) else None
+            ang = float(rng.choice([-1, 1]) * (rng.uniform(40, 90) if V else rng.uniform(15, 45)))
+            sc = float(rng.uniform(.7, 1.35) if V else rng.uniform(.85, 1.2))
             M = cv2.getRotationMatrix2D((crop.shape[1] / 2, crop.shape[0] / 2), ang, sc)
             crop = cv2.warpAffine(crop, M, (crop.shape[1], crop.shape[0]), borderValue=bg)
             coller(img, crop, box, "encre", rng)
@@ -190,7 +200,8 @@ def falsifier(flat, regions, p, Hpt, ftype, biblio, model_id, rng):
             effacer(img, box, bg); mode = "rect"
         else:
             if rng.random() < .8: effacer(img, box, bg)
-            mode = "rect" if rng.random() < .4 else "encre"
-        coller(img, crop, box, mode, rng)
+            mode = "rect" if (V or rng.random() < .4) else "encre"
+        if V: coller(img, crop, box, mode, rng, sc_range=(.75, 1.3), off=20)
+        else: coller(img, crop, box, mode, rng)
         return img, ftype, reg["key"], mode
     raise ValueError(ftype)
